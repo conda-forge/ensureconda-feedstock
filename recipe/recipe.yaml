@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: ensureconda
-  version: "1.7.0"
+  version: "1.8.0"
   python_min: "3.10"
 
 package:
@@ -11,10 +11,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/e/ensureconda/ensureconda-${{ version }}.tar.gz
-  sha256: 03cf27ffc3c976f4770263ce4fd2740d32de636da30252195b0a8cd9b7e26558
+  sha256: 9ccb510f65d3618a9e5a8143b34306f687d73e86383e130b6fc1ba243bce6438
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
   python:
@@ -24,7 +24,7 @@ build:
 requirements:
   host:
     - python ${{ python_min }}.*
-    - hatchling >=0.21.1
+    - hatchling >=1.27
     - hatch-vcs
     - pip
   run:
@@ -32,7 +32,7 @@ requirements:
     - appdirs
     - click >=5.1
     - filelock
-    - packaging
+    - packaging >=22
     - requests >=2
     - conda-package-streaming
 
