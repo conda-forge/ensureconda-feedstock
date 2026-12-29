@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: ensureconda
-  version: "1.8.0"
+  version: "1.9.0"
   python_min: "3.10"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/e/ensureconda/ensureconda-${{ version }}.tar.gz
-  sha256: 9ccb510f65d3618a9e5a8143b34306f687d73e86383e130b6fc1ba243bce6438
+  sha256: f278f37fdbd0f0c7ccbc4dbd1acd9a1f9bee8b936ee6c5c78884e079342a0d63
 
 build:
   number: 0
